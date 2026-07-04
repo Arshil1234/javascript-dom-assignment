@@ -1,0 +1,17 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(to right, blue, purple);
+}
+
+button {
+  padding: 10px 20px;
+}
+
+#cssCode {
+  margin-top: 20px;
+  background: white;
+  padding: 10px;
+  display: inline-block;
+}

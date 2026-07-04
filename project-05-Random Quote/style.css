@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+#quote {
+  font-size: 18px;
+  margin: 20px;
+}
+
+button {
+  padding: 10px 20px;
+}
